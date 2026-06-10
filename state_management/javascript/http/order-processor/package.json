@@ -12,7 +12,7 @@
     "author": "",
     "license": "ISC",
     "dependencies": {
-        "axios": "^0.25.0"
+        "axios": "^0.32.0"
     },
     "devDependencies": {
         "eslint": "^8.8.0",
